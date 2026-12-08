@@ -1,7 +1,7 @@
 // Service Worker — tuhinmohanta.com
-// v5.2.0 · Cache-first for static assets, network-first for HTML
+// v5-final · Cache-first for static assets, network-first for HTML
 
-const CACHE = 'tm-v5.2.0';
+const CACHE = 'tm-v5-final';
 const STATIC = [
   '/',
   '/index.html',
