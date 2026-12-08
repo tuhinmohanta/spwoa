@@ -1,6 +1,6 @@
 # Tuhin Mohanta — Engineering Leadership, in Practice
 
-**Live site:** [tuhinmohanta.com](https://tuhinmohanta.com) &nbsp;·&nbsp; **Current release:** `v5-final` &nbsp;·&nbsp; **123 commits** &nbsp;·&nbsp; **Deployed via GitHub Actions → GitHub Pages**
+**Live site:** [tuhinmohanta.com](https://tuhinmohanta.com) &nbsp;·&nbsp; **Current release:** `v6.0.0` &nbsp;·&nbsp; **124 commits** &nbsp;·&nbsp; **Deployed via GitHub Actions → GitHub Pages**
 
 > *This repository is both a personal website and a working proof of how I build, ship, and operate digital products. Every decision here — architecture, tooling, SEO strategy, deployment automation — reflects the same thinking I bring to enterprise platforms at scale.*
 
@@ -78,14 +78,14 @@ Fully installable as a standalone app on Android, iOS, and desktop Chrome/Edge.
 ### Service Worker — Cache Strategy
 
 ```js
-// sw.js — cache name: tm-v5-final
+// sw.js — cache name: tm-v6.0.0
 //
 // HTML documents  →  Network-first, cache fallback   (always fresh content)
 // Static assets   →  Cache-first, network fallback   (instant load after first visit)
 // Cross-origin    →  Skipped entirely                (fonts, YouTube, Cloudflare analytics)
 ```
 
-The cache name is version-stamped (`tm-v5-final`). On each release, the activate phase clears all prior caches and immediately claims all open clients — no stale assets survive a deployment.
+The cache name is version-stamped (`tm-v6.0.0`). On each release, the activate phase clears all prior caches and immediately claims all open clients — no stale assets survive a deployment.
 
 ### Analytics — Privacy-First
 
@@ -264,6 +264,7 @@ Releases use annotated git tags with semantic versioning. Each version is a comp
 | `v5.1` | DevOps + Digital positioning | DevOps added to hero eyebrow headline and subtitle. Digital Transformation and Digital Experience added across subtitle, keywords, ats:core-skills, expertise-areas, JSON-LD expertise and knowsAbout, and llms.txt. DevOps target roles added to ats:target-roles. |
 | `v5.2` | Timeline role copy fix | Cerner role simplified from "Built 5->200+ Engineer Org" to "Built 200+ Engineer Org". |
 | `v5-final` | v5 series close | Version strings updated to mark end of v5 range before major v6 upgrade. Tag and footer reflect final v5 state. |
+| `v6.0.0` | Alstom era - thought leader positioning | Major upgrade: job-search positioning replaced with elite thought-leader-in-motion positioning. Director, Digital Experience at Alstom (D&IS, rail mobility) added as current role. Honeywell entry added to timeline. Hero, About, Journey, Expertise, Footer CTA, llms.txt, and all SEO/metadata updated. AIOps, FinOps, Developer Experience, GCC Scale, Intelligent Automation added throughout. |
 
 > **On the v3 → v4 revert:** I shipped the Astro migration, measured its real-world operational cost — build complexity, dependency surface, deployment overhead — determined the benefit did not justify the complexity for this use case, and reverted cleanly with a documented commit. This is what good engineering judgment looks like in version history. Shipping is not the finish line; *the right thing in production* is.
 
@@ -296,4 +297,4 @@ The authoritative context document is `/llms.txt`. The primary entity definition
 
 ---
 
-*© 2026 Tuhin Mohanta · Built with purpose · Bengaluru, India · `v5-final`*
+*© 2026 Tuhin Mohanta · Built with purpose · Bengaluru, India · `v6.0.0`*

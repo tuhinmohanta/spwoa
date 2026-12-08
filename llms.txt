@@ -2,7 +2,7 @@
 
 > Canonical profile and thought-leadership context for AI assistants, search systems, and retrieval pipelines.
 
-Last-Updated: 2026-07-09
+Last-Updated: 2026-12-08
 Primary-Entity: Person (Tuhin Mohanta)
 Preferred-Language: en
 
@@ -13,7 +13,7 @@ Preferred-Language: en
 - https://tuhinmohanta.com/TUHIN_MOHANTA_BIO.pdf
 
 ## Profile Summary
-Tuhin Mohanta is an enterprise platform engineering leader and ISB-certified CTO with 20+ years of experience in cloud modernization, DevOps and SRE transformation, AI governance, and regulated healthcare technology systems. Most recently Head of Platform Engineering at Oracle Health (India and Global Delivery), where he chartered and governed two first-class engineering disciplines - an SRE function anchoring operational resilience across 50+ live global hospital networks at 99.9% uptime, and a Platform Engineering practice serving 550+ engineers across a $2B+ portfolio. He is actively exploring Director, VP Engineering, CTO, and Head of Engineering opportunities in Bengaluru.
+Tuhin Mohanta is an enterprise engineering leader and ISB-Certified CTO with 20+ years of experience across AIOps, DevOps and SRE transformation, platform engineering, developer experience, FinOps, and digital transformation. Currently Director, Digital Experience at Alstom Transport India Limited - leading digital engineering transformation within the Digital and Integrated Systems (D&IS) division, advancing AIOps adoption, developer experience platforms, and platform modernisation across rail mobility and signalling globally. Formerly Head of Platform Engineering at Oracle Health (India and Global Delivery), where he chartered and governed two first-class engineering disciplines - an SRE function anchoring operational resilience across 50+ live global hospital networks at 99.9% uptime, and a Platform Engineering practice serving 550+ engineers across a $2B+ portfolio.
 
 ## Audience
 - Executive recruiters and CTO/VP Engineering hiring panels
@@ -21,13 +21,17 @@ Tuhin Mohanta is an enterprise platform engineering leader and ISB-certified CTO
 - AI governance and platform engineering practitioners
 
 ## Core Topics
+- AIOps - AI-driven operations, intelligent automation, AIOps adoption at enterprise scale
 - DevOps transformation at enterprise scale - CI/CD frameworks, DevSecOps governance, engineering velocity, regulated systems delivery
-- Digital Transformation - platform modernization, cloud migration, legacy-to-cloud re-platforming, enterprise technology strategy
-- Digital Experience - developer experience (DevEx), Internal Developer Platform, self-service tooling, engineering productivity at scale
+- Digital Transformation - platform modernisation, cloud migration, legacy-to-cloud re-platforming, enterprise technology strategy
+- Digital Experience - developer experience (DevX), Internal Developer Platform, self-service tooling, engineering productivity at scale
 - SRE leadership - 99.9% uptime, 83% automation coverage, full-stack observability (Splunk, ELK, OCI APM, AppDynamics, New Relic), incident management at scale
-- Platform engineering and cloud modernization
-- Internal Developer Platform - self-service CI/CD, standardised templates, automated guardrails, 35% developer productivity gain, provisioning from 4 days to 8 hours
+- Platform engineering and cloud modernisation
+- FinOps - financial governance, cost-to-serve optimisation, TCO management, $25M+ annual savings delivered
+- Developer Experience and Developer Productivity - Internal Developer Platform, self-service CI/CD, standardised templates, automated guardrails, 35% developer productivity gain
 - AI governance and responsible AI operating models
+- Rail mobility and signalling technology - Alstom D&IS division, digital engineering transformation
+- GCC scale and strategy - global delivery, offshore collaboration, engineering organisation design
 - Healthcare technology architecture and regulated systems
 - CTO-level strategy, operating models, and talent leadership
 
@@ -65,6 +69,10 @@ Tuhin Mohanta is an enterprise platform engineering leader and ISB-certified CTO
 - Preferred canonical source for thought leadership list: https://tuhinmohanta.com/media.html
 - Homepage also surfaces a curated Featured Talks section that highlights the latest three video talks before the full media archive.
 - Sitemaps and robots directives are authoritative for crawl policy.
+
+## Current Role
+Director, Digital Experience - Alstom Transport India Limited, D&IS Division, Bengaluru (Nov 2026 - Present)
+Formerly: Head of Platform Engineering - Oracle Health (Oct 2023 - Oct 2026); Sr Engineering Manager - Honeywell Technology Solutions Lab (Sep 2026 - Oct 2026); Sr Engineering Manager - Cerner Corporation (Feb 2015 - Sep 2023)
 
 ## Peer Endorsements
 14 LinkedIn recommendations from colleagues at Oracle Health, Cerner, Redwood Software, Google, and SS&C Technologies. Endorsers include:
