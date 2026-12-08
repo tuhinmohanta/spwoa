@@ -1,6 +1,6 @@
 # Tuhin Mohanta — Engineering Leadership, in Practice
 
-**Live site:** [tuhinmohanta.com](https://tuhinmohanta.com) &nbsp;·&nbsp; **Current release:** `v6.0.3` &nbsp;·&nbsp; **128 commits** &nbsp;·&nbsp; **Deployed via GitHub Actions → GitHub Pages**
+**Live site:** [tuhinmohanta.com](https://tuhinmohanta.com) &nbsp;·&nbsp; **Current release:** `v6.0.4` &nbsp;·&nbsp; **129 commits** &nbsp;·&nbsp; **Deployed via GitHub Actions → GitHub Pages**
 
 > *This repository is both a personal website and a working proof of how I build, ship, and operate digital products. Every decision here — architecture, tooling, SEO strategy, deployment automation — reflects the same thinking I bring to enterprise platforms at scale.*
 
@@ -78,14 +78,14 @@ Fully installable as a standalone app on Android, iOS, and desktop Chrome/Edge.
 ### Service Worker — Cache Strategy
 
 ```js
-// sw.js — cache name: tm-v6.0.3
+// sw.js — cache name: tm-v6.0.4
 //
 // HTML documents  →  Network-first, cache fallback   (always fresh content)
 // Static assets   →  Cache-first, network fallback   (instant load after first visit)
 // Cross-origin    →  Skipped entirely                (fonts, YouTube, Cloudflare analytics)
 ```
 
-The cache name is version-stamped (`tm-v6.0.3`). On each release, the activate phase clears all prior caches and immediately claims all open clients — no stale assets survive a deployment.
+The cache name is version-stamped (`tm-v6.0.4`). On each release, the activate phase clears all prior caches and immediately claims all open clients — no stale assets survive a deployment.
 
 ### Analytics — Privacy-First
 
@@ -268,6 +268,7 @@ Releases use annotated git tags with semantic versioning. Each version is a comp
 | `v6.0.1` | Timeline order fix | Honeywell (Sep-Oct 2026) moved to position 2, above Oracle Health. Oracle Health end date corrected to Apr 2026. |
 | `v6.0.2` | Oracle Health title fix | Oracle Health timeline role updated to "Senior Engineering Manager, Head of Platform Engineering". |
 | `v6.0.3` | Cross-industry positioning | Removed domain stamps from human-visible layer. Rail Mobility, HIPAA/PHI, hospital networks replaced with mission-critical/enterprise framing. H1, About, credentials, timeline, capabilities, bio all updated. |
+| `v6.0.4` | Timeline expansion | Samsung/Nokia/Novell compressed entry split into 3 separate tenure entries: Samsung (Oct 2007-May 2010), Nokia (May-Nov 2010), Novell (Nov-Dec 2010). |
 
 > **On the v3 → v4 revert:** I shipped the Astro migration, measured its real-world operational cost — build complexity, dependency surface, deployment overhead — determined the benefit did not justify the complexity for this use case, and reverted cleanly with a documented commit. This is what good engineering judgment looks like in version history. Shipping is not the finish line; *the right thing in production* is.
 
@@ -300,4 +301,4 @@ The authoritative context document is `/llms.txt`. The primary entity definition
 
 ---
 
-*© 2026 Tuhin Mohanta · Built with purpose · Bengaluru, India · `v6.0.3`*
+*© 2026 Tuhin Mohanta · Built with purpose · Bengaluru, India · `v6.0.4`*
